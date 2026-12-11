@@ -99,26 +99,6 @@ The project is being developed as a hands-on learning experience in systems prog
 
 ---
 
-
-## 🤝 Community Contributions
-
-### Gallipoli Champions — Alpha Team
-**Volunteer Community Member | December 2026 – Present**
-
-Member of the Gallipoli cybersecurity community, participating in the Alpha Team and contributing to technical knowledge sharing.
-
-**Technical Contribution: Google Dorking & OSINT**
-
-- Authored a comprehensive Turkish article covering search engine fundamentals, Googlebot, crawling, indexing, `robots.txt`, `sitemap.xml`, and Google Dorking techniques.
-- Prepared technical explanations, practical examples, and supporting visuals.
-- Contributed the article through GitHub Pull Request #157, which was successfully merged into the official Gallipoli repository.
-
-**Links:**
-- [Gallipoli Community](https://gallipoli.xyz/)
-- [Google Dorking Article — Merged PR #157](https://github.com/gallipolixyz/gallipolixyz.github.io/pull/157)
-
----
-
 ## 🎓 Training & Practical Learning
 
 - **Türkiye Siber Vatan Programı (2025–2026):** Completed a five-day, in-person White Hat Hacker training program.
